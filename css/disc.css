@@ -1,0 +1,20 @@
+#hd .btn.ck#dcb{width:auto!important;min-width:44px;padding:0 6px!important;gap:0}
+#hd .btn.ck#dcb .shw{width:34px;height:24px;display:block;overflow:visible}
+#hd .btn.ck#dcb .shw .ch{transition:transform .3s}
+#hd .btn.ck#dcb[aria-expanded=true] .shw .ch{transform:translateY(2px) scaleY(-1);transform-origin:29px 11.8px}
+.pp-copy .dw{display:flex;flex-direction:column;align-items:flex-start;gap:3px}
+.pp-copy .dw small{font-size:12.5px;font-weight:600;color:#5B3F2E;letter-spacing:.02em;text-shadow:0 0 12px rgba(251,246,236,.95)}
+.pp-copy button.tx{font:inherit;font-size:16px;font-weight:600;background:none;border-top:0;border-left:0;border-right:0;cursor:pointer;display:inline-flex;align-items:center;gap:7px;text-align:right}
+.pp-copy button.tx svg{width:12px;height:12px;stroke:currentColor;fill:none;stroke-width:1.6;stroke-linecap:round;stroke-linejoin:round;transition:transform .3s}
+.pp-copy button.tx[aria-expanded=true] svg{transform:scaleY(-1)}
+#dcm{position:fixed;z-index:60;width:min(300px,calc(100vw - 24px));background:var(--ivory,#F4EEE2);color:#2A1810;border:1px solid rgba(42,24,16,.14);border-radius:8px;direction:rtl;text-align:right;opacity:0;visibility:hidden;transform:translateY(-6px);transition:opacity .25s,transform .25s,visibility .25s;padding:6px 0}
+#dcm.up{transform:translateY(6px)}
+#dcm.on{opacity:1;visibility:visible;transform:none}
+#dcm .dh{font-size:12.5px;color:#8A7968;padding:8px 20px 6px;letter-spacing:.02em}
+#dcm a,#dcm button{display:flex;align-items:center;gap:16px;width:100%;box-sizing:border-box;padding:16px 20px;background:none;border:0;color:inherit;font:inherit;text-align:right;text-decoration:none;cursor:pointer;-webkit-tap-highlight-color:transparent}
+#dcm a:hover,#dcm button:hover,#dcm a:focus-visible,#dcm button:focus-visible{background:rgba(42,24,16,.05);outline:0}
+#dcm hr{border:0;border-top:1px solid rgba(42,24,16,.12);margin:0 20px}
+#dcm svg{width:28px;height:28px;flex:none;fill:none;stroke:currentColor;stroke-width:1.2;stroke-linecap:round;stroke-linejoin:round}
+#dcm b{display:block;font-size:18px;font-weight:700;line-height:1.3}
+#dcm small{display:block;font-size:14px;color:#6F5F51;font-weight:500;line-height:1.5;margin-top:2px}
+@media(prefers-reduced-motion:reduce){#dcm,#dcm *,#hd .btn.ck#dcb .shw .ch{transition:none!important}}
